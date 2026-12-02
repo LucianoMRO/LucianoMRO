@@ -82,6 +82,4 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:4B0082&height=3&section=footer" />
 </p>
 
-<p align="center">
-  <sub>LucianoMRO · GitHub · 2026</sub>
-</p>
+![Visitas](https://komarev.com/ghpvc/?username=LucianoMRO&color=8A2BE2&style=for-the-badge&label=VISITAS)
