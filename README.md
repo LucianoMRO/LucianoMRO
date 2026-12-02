@@ -4,7 +4,13 @@
 
 <!-- ===================================== -->
 
-<p align="left">   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />   &nbsp;   <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" /> </p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />
+</p>
 
 <!-- ===================================== -->
 
@@ -12,11 +18,9 @@
 
 <!-- ===================================== -->
 
-<!-- SOBRE MIM -->
-
-<h2 align="center">   <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" /> </h2>
-
-<h3 align="center">   Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias. </h3>
+<h3 align="center">
+  Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
+</h3>
 
 <br>
 
@@ -46,5 +50,6 @@
 
 <p align="center">
   <sub>
-     LucianoMRO · GitHub · 2026
+    LucianoMRO · GitHub · 2026
+  </sub>
 </p>
