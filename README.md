@@ -4,7 +4,7 @@
 
 <!-- DESCRIÇÃO -->
 <h2 align="center">
- Olá! Sou Luciano, estudante de programação, com foco em desenvolvimento Full Stack e interesse em aprimorar minhas habilidades e conhecimentos em tecnologia.
+ Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
 </h2>
 
 ---
