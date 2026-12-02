@@ -1,6 +1,6 @@
 
+<h2 align="center">👨‍💻 Sobre mim</h2>
 <!-- GIF PRINCIPAL -->
-
 
 <!-- DESCRIÇÃO -->
 <h2 align="center">
