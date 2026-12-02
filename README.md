@@ -1,15 +1,10 @@
 <!-- LOGO DO PERFIL -->
 
-<p align="left">
-  <img src="https://img.shields.io/badge/🛡-22C55E?style=for-the-badge&labelColor=14532D" />
-</p>
+<p align="left">   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="45" /> </p>
 
 <!-- SOBRE MIM -->
 
-<h2 align="center">
-  <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />
-  <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
-</h2>
+<h2 align="center">   <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />   <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" /> </h2>
 
 <h3 align="center">
   Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
@@ -19,11 +14,7 @@
 
 <!-- TECNOLOGIAS -->
 
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="40" />
-
-</div>
+<div align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="40" /> </div>
 
 <br>
 
