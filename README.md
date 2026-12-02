@@ -35,7 +35,7 @@
 <!-- REDES SOCIAIS -->
 <div align="center">
 
-<img src="https://img.shields.io/badge/CONTATO-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REDESOCIAL-8A2BE2?style=for-the-badge" />
 
 <br><br>
 
