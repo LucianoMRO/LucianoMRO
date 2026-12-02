@@ -1,5 +1,7 @@
 <h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=300&lines=👨‍💻+Sobre+mim" />
+  <a href="#" style="color: #8A2BE2; text-decoration: none;">
+    👨‍💻 Sobre mim
+  </a>
 </h2>
 
 <h2 align="center">
