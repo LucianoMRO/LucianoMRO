@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12062B,35:6D28D9,70:A855F7,100:E879F9&height=190&section=header&text=Luciano&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%E2%80%A2%20Full%20Stack&descSize=17&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=E9D5FF&center=true&vCenter=true&width=700&height=36&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=E9D5FF&center=true&vCenter=true&width=700&height=36&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa...%C3%A7%C3%A3o;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
 
