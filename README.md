@@ -62,7 +62,7 @@
 <!-- FOOTER -->
 <div align="center">
 
-<sub>Aberto a oportunidades de estágio e vaga júnior. Vamos conversar!</sub>
+
 
 <br><br>
 
