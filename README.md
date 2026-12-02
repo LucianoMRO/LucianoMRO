@@ -1,86 +1,73 @@
-<!-- ===================================== -->
-
 <!-- HEADER -->
+<div align="center">
 
-<!-- ===================================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:4B0082&height=150&section=header&text=Luciano&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%7C%20Full%20Stack&descSize=16&descAlignY=62" width="100%" />
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />
-</p>
+<img src="https://img.shields.io/badge/FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
+&nbsp;
+<img src="https://img.shields.io/badge/ESTUDANTE-8A2BE2?style=for-the-badge" />
 
-<br>
+<br><br>
 
-<!-- ===================================== -->
-
-<!-- MAIN BODY -->
-
-<!-- ===================================== -->
-
-<h3 align="center">
-  Olá! Sou Luciano, estudante de programação, atualmente dedicando-me ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
+<h3>
+  Olá! Sou Luciano, estudante de programação,<br>
+  atualmente dedicando-me ao desenvolvimento Full Stack<br>
+  e ao aprendizado de novas tecnologias.
 </h3>
 
-<br>
-
-<!-- ===================================== -->
-
-<!-- TECNOLOGIAS -->
-
-<!-- ===================================== -->
-
-<h2 align="center">
-  <img src="https://img.shields.io/badge/💻_Tecnologias-8A2BE2?style=for-the-badge" />
-</h2>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="40" />
 </div>
 
 <br>
 
-<!-- ===================================== -->
+<!-- TECNOLOGIAS -->
+<div align="center">
 
-<!-- REDES SOCIAIS -->
+<img src="https://img.shields.io/badge/TECNOLOGIAS-8A2BE2?style=for-the-badge" />
 
-<!-- ===================================== -->
+<br><br>
 
-<h2 align="center">
-  <img src="https://img.shields.io/badge/🌐_Redes_sociais-8A2BE2?style=for-the-badge" />
-</h2>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="42" />
 
-<p align="center">
-  <a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
-    <img src="https://img.shields.io/badge/YouTube-6A0DAD?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/luciano.tech2026/">
-    <img src="https://img.shields.io/badge/Instagram-8A2BE2?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.tiktok.com/@luciano.tech2026">
-    <img src="https://img.shields.io/badge/TikTok-9932CC?style=for-the-badge&logo=tiktok&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/lucianoro/">
-    <img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+</div>
 
 <br>
 
-<!-- ===================================== -->
+<!-- REDES SOCIAIS -->
+<div align="center">
+
+<img src="https://img.shields.io/badge/CONTATO-8A2BE2?style=for-the-badge" />
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/lucianoro/">
+  <img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
+  <img src="https://img.shields.io/badge/YouTube-6A0DAD?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/luciano.tech2026/">
+  <img src="https://img.shields.io/badge/Instagram-8A2BE2?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.tiktok.com/@luciano.tech2026">
+  <img src="https://img.shields.io/badge/TikTok-9932CC?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a>
+
+</div>
+
+<br>
 
 <!-- FOOTER -->
+<div align="center">
 
-<!-- ===================================== -->
+<sub>Aberto a oportunidades de estágio e vaga júnior. Vamos conversar!</sub>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:4B0082&height=3&section=footer" />
-</p>
-<p aling=center">
+<br><br>
 
-![Visitas](https://komarev.com/ghpvc/?username=LucianoMRO&color=8A2BE2&style=for-the-badge&label=VISITAS)
+<img src="https://komarev.com/ghpvc/?username=LucianoMRO&color=8A2BE2&style=for-the-badge&label=VISITAS" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:4B0082&height=90&section=footer" width="100%" />
+
+</div>
