@@ -36,6 +36,3 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9,40:A855F7,75:6D28D9,100:12062B&height=80&section=footer" width="100%" />
 
 </div>
-
-
-troque as fonte para 8bit dos texto e troque as cor dos texto para ficar mais bonito
