@@ -1,9 +1,6 @@
 <h2 align="center">
-  <a href="#" style="color: #8A2BE2; text-decoration: none;">
-    👨‍💻 Sobre mim
-  </a>
+  <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=flat&labelColor=8A2BE2&color=8A2BE2" />
 </h2>
-
 <h2 align="center">
   Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
 </h2>
