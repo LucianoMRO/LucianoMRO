@@ -7,7 +7,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
 
 <br><br>
-<img src="./personagemanimado.gif" height="64" />
+<img src="assets/assets/assets/personagemanimado.gif" height="64" />
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="46" />
 
