@@ -1,14 +1,6 @@
 <div align="center">
 
-<img src="assets/assets/assets/banner.svg" width="100%" alt="Luciano - Estudante de Programação | Full Stack" />
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="42" />
-
-<br><br>
-
-<img src="assets/assets/assets/divider.svg" width="70%" />
+<img src="assets/editor.svg" width="100%" alt="luciano.ts - Estudante de Programação | Full Stack" />
 
 <br>
 
