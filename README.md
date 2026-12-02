@@ -4,13 +4,7 @@
 
 <!-- ===================================== -->
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />
-</p>
+<table width="100%">   <tr>     <td align="left" width="50%">       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />       &nbsp;       <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />     </td>     <td align="center" width="50%">       <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />     </td>   </tr> </table>
 
 <!-- ===================================== -->
 
@@ -26,9 +20,13 @@
 
 <!-- TECNOLOGIAS -->
 
-<h2 align="center">   <img src="https://img.shields.io/badge/💻_Tecnologias-8A2BE2?style=for-the-badge" /> </h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/💻_Tecnologias-8A2BE2?style=for-the-badge" />
+</h2>
 
-<div align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="40" /> </div>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="40" />
+</div>
 
 <br>
 
@@ -49,7 +47,5 @@
 </p>
 
 <p align="center">
-  <sub>
-    LucianoMRO · GitHub · 2026
-  </sub>
+  <sub>LucianoMRO · GitHub · 2026</sub>
 </p>
