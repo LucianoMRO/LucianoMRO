@@ -10,7 +10,7 @@
 ---
 
 <!-- TECNOLOGIAS FRONT-END -->
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" />
+<p align="center"><img src="https://img.shields.io/badge/FULL%20STACK-8A2BE2?style=for-the-badge&logo=code&logoColor=white" />
 </p>
 
 ---
