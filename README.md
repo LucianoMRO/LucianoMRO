@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Luciano - Estudante de Programação | Full Stack" />
+<img src="assets/assets/assets/banner.svg" width="100%" alt="Luciano - Estudante de Programação | Full Stack" />
 
 <br>
 
