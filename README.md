@@ -46,5 +46,5 @@
 
 <p align="center">
   <sub>
-    Perfil: LucianoMRO · GitHub · 2026
+     LucianoMRO · GitHub · 2026
 </p>
