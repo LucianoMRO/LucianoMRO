@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:8A2BE2,100:4B0082&height=120&section=header&text=Luciano&fontSize=40&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Estudante%20de%20Programa%C3%A7%C3%A3o&descSize=15&descAlignY=65" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1200&color=C084FC&center=true&vCenter=true&width=520&height=30&lines=Desenvolvimento+Full+Stack;Aprendendo+novas+tecnologias;Aberto+a+oportunidades+de+est%C3%A1gio" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1200&color=C084FC&center=true&vCenter=true&width=600&height=30&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
 
 <br>
 
