@@ -9,6 +9,7 @@
 <img src="assets/assets/assets/personagemanimado.gif" height="95" />
 
 <br>
+<br>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="46" />
 
