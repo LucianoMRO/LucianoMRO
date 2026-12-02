@@ -12,16 +12,19 @@
 <br><br>
 
 <a href="https://www.linkedin.com/in/lucianoro/">
-  <img src="https://img.shields.io/badge/LinkedIn-4B0082?style=flat-square&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36" />
 </a>
+&nbsp;
 <a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
-  <img src="https://img.shields.io/badge/YouTube-6A0DAD?style=flat-square&logo=youtube&logoColor=white" />
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="36" />
 </a>
+&nbsp;
 <a href="https://www.instagram.com/luciano.tech2026/">
-  <img src="https://img.shields.io/badge/Instagram-8A2BE2?style=flat-square&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="36" />
 </a>
+&nbsp;
 <a href="https://www.tiktok.com/@luciano.tech2026">
-  <img src="https://img.shields.io/badge/TikTok-9932CC?style=flat-square&logo=tiktok&logoColor=white" />
+  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" height="36" />
 </a>
 
 <br><br>
