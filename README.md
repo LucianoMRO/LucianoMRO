@@ -37,7 +37,3 @@
 
 </div>
 
-
-quero q fica escrevendo essa pare ola sou luciano 
-
-em fonte de 8bit
