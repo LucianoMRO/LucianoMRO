@@ -4,6 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=15&duration=3500&pause=1200&color=E9D5FF&center=true&vCenter=true&width=900&height=50&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o...;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
 
+<br><br>
 
 <img src="assets/assets/assets/personagemanimado.gif" height="95" />
 
