@@ -48,6 +48,5 @@
 
 <!-- SEPARADOR NEON -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5D4,100:003B48&height=3&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:4B0082&height=3&section=footer" />
 </p>
-
