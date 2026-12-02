@@ -46,6 +46,5 @@
 
 <p align="center">
   <sub>
-    Perfil: luki · GitHub · Conta criada em [DATA DE CRIAÇÃO]
-  </sub>
+    Perfil: LucianoMRO · GitHub · 2026
 </p>
