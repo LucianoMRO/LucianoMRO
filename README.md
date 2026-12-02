@@ -1,4 +1,6 @@
- 👨‍💻 Sobre mim
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=300&lines=👨‍💻+Sobre+mim" />
+</h2>
 
 <h2 align="center">
   Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
