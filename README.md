@@ -1,22 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:8A2BE2,100:4B0082&height=120&section=header&text=Luciano&fontSize=40&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Estudante%20de%20Programa%C3%A7%C3%A3o&descSize=15&descAlignY=65" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E0B3A,40:6D28D9,100:A855F7&height=170&section=header&text=Luciano&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%E2%80%A2%20Full%20Stack&descSize=16&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1200&color=C084FC&center=true&vCenter=true&width=600&height=30&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1200&color=D8B4FE&center=true&vCenter=true&width=620&height=32&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
 
 <br>
 
-<img src="https://img.shields.io/badge/FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
-&nbsp;
-<img src="https://img.shields.io/badge/ESTUDANTE-8A2BE2?style=for-the-badge" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E0B3A,50:A855F7,100:1E0B3A&height=2&section=header" width="50%" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="42" />
 
 <br><br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="40" />
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8A2BE2,100:4B0082&height=2&section=header" width="60%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E0B3A,50:A855F7,100:1E0B3A&height=2&section=header" width="50%" />
 
 <br>
 
@@ -38,8 +36,8 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=LucianoMRO&color=8A2BE2&style=flat-square&label=VISITAS" />
+<img src="https://komarev.com/ghpvc/?username=LucianoMRO&color=6D28D9&style=flat-square&label=VISITAS" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:8A2BE2,100:4B0082&height=60&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,60:6D28D9,100:1E0B3A&height=70&section=footer" width="100%" />
 
 </div>
