@@ -10,8 +10,7 @@
 ---
 
 <!-- TECNOLOGIAS FRONT-END -->
-<p align="center">
- <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,mysql&theme=dark" />
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" />
 </p>
 
 ---
