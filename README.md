@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=E9D5FF&center=true&vCenter=true&width=700&height=36&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o...;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
+
 
 <br><br>
 <img src="assets/assets/assets/personagemanimado.gif" height="95" />
