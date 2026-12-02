@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=10&duration=1800&pause=1500&color=E9D5FF&center=true&vCenter=true&width=700&height=45&lines=OL%C3%81!+SOU+LUCIANO" />
 
-
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=400&size=9&duration=3500&pause=1500&color=E9D5FF&center=true&vCenter=true&width=1000&height=65&lines=OL%C3%81!+SOU+LUCIANO%2C+ESTUDANTE+DE+PROGRAMA%C3%87%C3%83O...;DEDICANDO-ME+AO+DESENVOLVIMENTO+FULL+STACK;E+AO+APRENDIZADO+DE+NOVAS+TECNOLOGIAS" />
 
 <br><br>
 <img src="assets/assets/assets/personagemanimado.gif" height="95" />
