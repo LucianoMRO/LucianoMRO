@@ -1,16 +1,12 @@
 <!-- HEADER -->
 
-<!-- ===================================== -->
-
-<div align="center">
-  <img align="left" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />
-
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="38" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://img.shields.io/badge/👨‍💻_Sobre_mim-8A2BE2?style=for-the-badge&labelColor=8A2BE2" />
-
-  <img align="right" src="https://img.shields.io/badge/-FULL_STACK-22C55E?style=for-the-badge&labelColor=14532D" />
-</div>
-
-<br>
+</p>
 
 <!-- ===================================== -->
 
