@@ -21,7 +21,7 @@
 <!-- ===================================== -->
 
 <h3 align="center">
-  Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
+  Olá! Sou Luciano, estudante de programação, atualmente dedicando-me ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias.
 </h3>
 
 <br>
