@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="assets/divider.svg" width="70%" />
+<img src="aassets/assets/assets/divider.svg" width="70%" />
 
 <br>
 
