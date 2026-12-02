@@ -10,8 +10,17 @@
 ---
 
 <!-- TECNOLOGIAS FRONT-END -->
-<p align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="65" />
-</p>
+<div align="center">
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="65" />
+
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="35" />
+
+  <br>
+
+  <img src="https://img.shields.io/badge/FULL%20STACK-8A2BE2?style=for-the-badge" />
+
+</div>
 
 ---
 
