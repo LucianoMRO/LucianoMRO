@@ -22,6 +22,3 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=LucianoMRO&color=6D28D9&style=flat-square&label=VISITAS" />
-
-</div>
