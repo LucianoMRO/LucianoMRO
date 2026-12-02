@@ -1,4 +1,4 @@
-## 👨‍💻 Sobre mim
+ 👨‍💻 Sobre mim
 
 \<h2 align="center">   Olá! Sou Luciano, estudante de programação, atualmente me dedicando ao desenvolvimento Full Stack e ao aprendizado de novas tecnologias. \</h2>
 
