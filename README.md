@@ -38,5 +38,3 @@
 <a href="https://www.tiktok.com/@luciano.tech2026">
   <img src="https://img.shields.io/badge/TikTok-FE2C55?style=for-the-badge&logo=tiktok&logoColor=white" height="40" />
 </a>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9,40:A855F7,75:6D28D9,100:12062B&height=80&section=footer" width="100%" />
-</div>
