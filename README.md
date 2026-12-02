@@ -5,6 +5,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=E9D5FF&center=true&vCenter=true&width=700&height=36&lines=Ol%C3%A1!+Sou+Luciano%2C+estudante+de+programa%C3%A7%C3%A3o;Dedicando-me+ao+desenvolvimento+Full+Stack;e+ao+aprendizado+de+novas+tecnologias" />
 
 <br>
+<img src="./personagem.svg" height="64" />
+
+<br>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
 
@@ -33,6 +36,9 @@
 <a href="https://www.tiktok.com/@luciano.tech2026">
   <img src="https://img.shields.io/badge/TikTok-FE2C55?style=for-the-badge&logo=tiktok&logoColor=white" height="40" />
 </a>
+
+<br><br>
+<img src="./personagem.svg" height="220" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E879F9,40:A855F7,75:6D28D9,100:12062B&height=80&section=footer" width="100%" />
 
