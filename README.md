@@ -39,3 +39,5 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
 
 </div>
+
+<img src="assets/assets/assets/personagemanimado.gif" height="95" />
