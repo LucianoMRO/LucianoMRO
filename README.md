@@ -1,23 +1,11 @@
 <div align="center">
 
-<!-- BANNER SUPERIOR -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12062B,35:6D28D9,70:A855F7,100:E879F9&height=170&section=header&text=Luciano&fontSize=68&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%E2%80%A2%20Full%20Stack&descSize=20&descAlignY=64" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12062B,35:6D28D9,70:A855F7,100:E879F9&height=190&section=header&text=Luciano&fontSize=60&fontColor=ffffff&fontAlignY=34&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%E2%80%A2%20Full%20Stack&descSize=18&descAlignY=58" width="100%" />
 
-<!-- MASCOTE (anda sobre cada tecnologia em loop) + TECNOLOGIAS: mesma largura = alinhamento exato -->
-<img src="assets/mascote-tecnologias.svg" width="681" /><br>
+<img src="assets/mascote-tecnologias.svg" width="721" /><br>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" width="681" />
 
-<br><br>
-
-<!-- DIVISOR COM ESTRELA -->
-<img src="assets/divisor.svg" width="55%" />
-
-<br>
-
-<!-- REDES SOCIAIS -->
-<font size="4">🟣 Redes Sociais</font>
-
-<br><br>
+<img src="assets/divisor-redes.svg" width="55%" />
 
 <a href="https://www.linkedin.com/in/lucianoro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="46" /></a>
 &nbsp;
@@ -27,14 +15,8 @@
 &nbsp;
 <a href="https://www.tiktok.com/@luciano.tech2026"><img src="https://img.shields.io/badge/TikTok-FE2C55?style=for-the-badge&logo=tiktok&logoColor=white" height="46" /></a>
 
-<br><br>
-
-<!-- LINHA INFERIOR -->
 <img src="assets/divisor.svg" width="55%" />
 
-<br>
-
-<!-- ROSAS PIXEL ART -->
 <img src="assets/rosepurple.png" width="100%" />
 
 </div>
