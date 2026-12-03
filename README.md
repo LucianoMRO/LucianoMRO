@@ -40,4 +40,4 @@
 
 </div>
 
-<img src="rosepurple.png" height="95" />
+<img src="rosepurple.png" height="150" />
