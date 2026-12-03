@@ -40,4 +40,4 @@
 
 </div>
 
-<img src="assets/assets/assets/personagemanimado.gif" height="95" />
+<img src="rosepurple.png" height="95" />
