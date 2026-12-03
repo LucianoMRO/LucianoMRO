@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12062B,35:6D28D9,70:A855F7,100:E879F9&height=190&section=header&text=Luciano&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=Estudante%20de%20Programa%C3%A7%C3%A3o%20%E2%80%A2%20Full%20Stack&descSize=17&descAlignY=60" width="100%" />
 
@@ -6,8 +6,7 @@
 
 <img src="assets/assets/assets/personagemanimado.gif" height="95" />
 
-<br>
-<br>
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,postgresql&theme=dark" height="46" />
 
@@ -16,9 +15,10 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
 
 <br>
-<br>
 
 🟣 Redes Sociais
+
+<br>
 
 <a href="https://www.linkedin.com/in/lucianoro/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" />
@@ -36,8 +36,12 @@
   <img src="https://img.shields.io/badge/TikTok-FE2C55?style=for-the-badge&logo=tiktok&logoColor=white" height="40" />
 </a>
 
+<br><br>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:C084FC,100:12062B&height=2&section=header" width="55%" />
 
-</div>
+<br><br>
 
-<img src="rosepurple.png" height="150" />
+<img src="rosepurple.png" width="100%" />
+
+</div>
