@@ -23,4 +23,4 @@ Aqui registro meus estudos e experimentos.
   <a href="https://www.instagram.com/luciano.tech2026/"><img src="assets/badge-instagram.png" width="132" alt="Instagram" /></a>
   <a href="https://www.tiktok.com/@luciano.tech2026"><img src="assets/badge-tiktok.png" width="110" alt="TikTok" /></a>
 </p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12062B,50:6D28D9,100:E879F9&height=40&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=6" width="100%" alt="" />
