@@ -20,7 +20,7 @@ Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro
 
 🌐 Contato
 
-Portfolio: lucianomro.github.io
+Portfolio: https://www.lucianomro.github.io
 
 LinkedIn: https://www.linkedin.com/in/lucianoro
 
