@@ -40,5 +40,3 @@ Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
 
-
-ponha
