@@ -34,8 +34,8 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
 </a>
 <a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>                                         github.com/LucianoMRO
-
+</a>     
+br github.com/LucianoMRO
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
