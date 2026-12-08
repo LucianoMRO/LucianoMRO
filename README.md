@@ -39,7 +39,3 @@ Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
-
-
-
-deixa as borda mais arredondado do youtube linkedin portifolo e no inicio do linkedin ponhar o simbolo igual do youtube e no header mude a fonte e aumnete a letra levemente deixe mais estilizado mas compressensivel de ler
