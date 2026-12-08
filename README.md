@@ -33,7 +33,7 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
   <img src="./assets/linkedin.png" height="38">
 </a>
 <a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
-  <img src="./assets/youtube.png" height="38">
+  <img src="assets/youtube(1).png" height="38">
 </a>
 
 </div>
