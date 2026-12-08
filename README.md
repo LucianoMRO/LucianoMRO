@@ -22,8 +22,8 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
 
     Portfolio: lucianomro.github.io                                   
 
-    LinkedIn: linkedin.com/in/lucianoro                                  <img src="assets/linkedin(1).png" height="38">
-</a>
+ <img src="assets/linkedin(1).png" height="38">
+</a>    LinkedIn: linkedin.com/in/lucianoro                                 
 
     YouTube: https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
 <br>
