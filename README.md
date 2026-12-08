@@ -26,5 +26,16 @@ Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro
 
     YouTube: https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
 <br>
+<a href="https://lucianomro.github.io" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/lucianoro" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
