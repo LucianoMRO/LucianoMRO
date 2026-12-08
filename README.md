@@ -7,6 +7,7 @@
 
 Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro meus estudos e experimentos.
 
+
 🛠️ Tecnologias
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,mysql&theme=dark" />
