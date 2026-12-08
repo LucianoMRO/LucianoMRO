@@ -27,7 +27,7 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
     YouTube: https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
 <br>
 <a href="https://lucianomro.github.io" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="assets/Botão GitHub Portfólio Roxo.png" />
 </a>
 <a href="https://linkedin.com/in/lucianoro">
   <img src="assets/badge-linkedin.png" />
