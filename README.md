@@ -33,7 +33,7 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
   <img src="assets/badge-linkedin.png" />
 </a>
 <a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <img src="assets/badge-youtube.png" />
 </a>     
 
 </div>
