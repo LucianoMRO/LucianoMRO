@@ -24,7 +24,7 @@ Portfolio: lucianomro.github.io
 
 LinkedIn: linkedin.com/in/lucianoro
 
-YouTube: www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
+YouTube: youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
 
 <br>
 
