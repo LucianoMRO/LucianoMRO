@@ -5,7 +5,7 @@
 </div>
 <br>
 👋 Sobre mim
-
+<br>
 Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro meus estudos e experimentos.
 <br>
 🛠️ Tecnologias
