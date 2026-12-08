@@ -30,11 +30,11 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
   <img src="assets/portfolio-github(1).png" />
 </a>
 <a href="https://linkedin.com/in/lucianoro">
-  <img src="assets/badge-linkedin.png" />
+  <img src="./assets/linkedin.png" height="38">
 </a>
-<a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ" target="_blank">
-  <img src="assets/badge-youtube.png" />
-</a>     
+<a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
+  <img src="./assets/youtube.png" height="38">
+</a>
 
 </div>
 
