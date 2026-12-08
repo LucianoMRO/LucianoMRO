@@ -8,7 +8,7 @@
 
 👋 Sobre mim
 
-Olá! Sou Luciano, estudante de programação com foco em desenvolvimento Full Stack. Aqui compartilho meus estudos, projetos e experimentos, registrando minha evolução no mundo da tecnologia.
+Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Full Stack. Aqui compartilho meus estudos, projetos e experimentos, registrando minha evolução no mundo da tecnologia.
 
 <br>
 
