@@ -20,12 +20,19 @@ Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro
 
 🌐 Contato
 
-Portfolio: lucianomro.github.io
+<div align="center">
 
-LinkedIn: linkedin.com/in/lucianoro
+<a href="https://lucianomro.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=flat-square&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/lucianoro">
+  <img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
+  <img src="https://img.shields.io/badge/YouTube-9333EA?style=flat-square&logo=youtube&logoColor=white" />
+</a>
 
-YouTube: youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
-
+</div>
 <br>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
