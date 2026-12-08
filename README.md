@@ -11,7 +11,7 @@ Estudante de programação com foco em desenvolvimento Full Stack. Aqui registro
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,mysql&theme=dark" />
 🌐 Contato
 
-    Website: lucianomro.github.io
+    Portfolio: lucianomro.github.io
 
     LinkedIn: linkedin.com/in/lucianoro
 
