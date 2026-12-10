@@ -25,17 +25,6 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
     LinkedIn: linkedin.com/in/lucianoro                                 
 
     YouTube: https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ
-<br>
-<a href="https://lucianomro.github.io" target="_blank">
-  <img src="assets/portfolio-github(1).png" />
-</a>
-<a href="https://linkedin.com/in/lucianoro">
-  <img src="assets/linkedin(1).png" height="38">
-</a>
-<a href="https://www.youtube.com/channel/UCYqt7iMMHaD5-99XDHXX1jQ">
-  <img src="assets/youtube(1).png" height="38">
-</a>
 
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
