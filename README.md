@@ -18,13 +18,4 @@ Olá! Eu sou Luciano, estudante de programação com foco em desenvolvimento Ful
 
 <br>
 
-🌐 Contato
-
-    Portfolio: lucianomro.github.io                                   
-
-    LinkedIn: linkedin.com/in/lucianoro                                 
-
-    
-
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12062B,50:6D28D9,100:E879F9&height=3" width="100%" />
